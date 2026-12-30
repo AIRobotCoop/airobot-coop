@@ -1,12 +1,12 @@
-# Ai机器人社区 · airobot-comm
+# Ai机器人社区 · airobot-coop
 桌面AI机器人社区，致力于打造轻量、可扩展的桌面airobot应用框架，推动AI机器人在学习/陪伴/商务服务领域的应用落地。
 目前开源和商业化版本多款产品已经在商业服务、儿童学习陪伴、老人康养服务等领域实际运营；
 
 ## 🌟 核心项目
 | 项目名称 | 作者 | 项目简介 | 
 |----------|------|---------|
-|[airobot-assistant](https://github.com/airobot-comm/airobot-assistant) | [ronnie](https://github.com/ronnieshi79) | 轻量、功能可扩展的语音服务桌面AI机器人助手，支持多类场景功能扩展，支持小智ai，coze，dify等云端智能体集成 |
-|[wait-agent](https://github.com/airobot-comm/wait-agent) | [kikakkz](https://github.com/kikakkz) | 轻量Vibe Agent会话管理终端，一个终端管理多个vibe Agent，让Vibe并行开发省心，高效，真正专注心流 |
+|[airobot-assistant](https://github.com/airobotcoop/airobot-assistant) | [ronnie](https://github.com/ronnieshi79) | 轻量、功能可扩展的语音服务桌面AI机器人助手，支持多类场景功能扩展，支持小智ai，coze，dify等云端智能体集成 |
+|[wait-agent](https://github.com/airobotcoop/wait-agent) | [kikakkz](https://github.com/kikakkz) | 轻量Vibe Agent会话管理终端，一个终端管理多个vibe Agent，让Vibe并行开发省心，高效，真正专注心流 |
 
 ## 🤝 加入社区
 - 欢迎参与AI机器人技术开发，提交Issue/PR，参与项目共建
